@@ -3,68 +3,96 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Suppression de Compte – Octopus</title>
+  <title>Suppression de compte – Octopus</title>
   <style>
     body {
       font-family: Arial, sans-serif;
-      padding: 40px;
-      max-width: 800px;
-      margin: auto;
-      line-height: 1.6;
-    }
-    h1, h2 {
+      background: #f7f7f7;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
       color: #333;
     }
-    .cta {
-      display: inline-block;
-      padding: 10px 20px;
-      margin-top: 15px;
-      background-color: #007bff;
-      color: #fff;
-      border-radius: 6px;
-      text-decoration: none;
+    .container {
+      background: #fff;
+      max-width: 600px;
+      width: 90%;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
     }
-    footer {
-      margin-top: 40px;
-      font-size: 0.9em;
-      color: #777;
+    h1 {
+      text-align: center;
+      color: #1E293B;
+    }
+    p {
+      line-height: 1.6;
+    }
+    form {
+      margin-top: 25px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    button {
+      background-color: #1E293B;
+      color: #fff;
+      padding: 14px;
+      width: 100%;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background-color: #32435D;
+    }
+    .footer {
+      margin-top: 30px;
+      font-size: 14px;
+      text-align: center;
+      color: #666;
     }
   </style>
 </head>
 <body>
-  <h1>Suppression de votre compte Octopus</h1>
 
-  <p>
-    Vous pouvez demander la suppression définitive de votre compte et de toutes vos données
-    personnelles associées à l’application <strong>Octopus</strong>.
-  </p>
+  <div class="container">
+    <h1>Suppression de compte</h1>
 
-  <h2>Données supprimées</h2>
-  <p>
-    Lors de la suppression de votre compte, les données suivantes seront supprimées :
-  </p>
-  <ul>
-    <li>Données de profil (email, nom, identifiants)</li>
-    <li>Données générées dans l'application</li>
-    <li>Historique et préférences utilisateur</li>
-  </ul>
+    <p>
+      Vous pouvez demander la suppression de votre compte et de toutes les données associées
+      conformément au RGPD et à notre politique de confidentialité.
+    </p>
 
-  <h2>Demander la suppression</h2>
-  <p>
-    Pour demander la suppression de votre compte, cliquez sur le lien ci-dessous ou envoyez-nous un email :
-  </p>
+    <p>
+      Remplissez le formulaire ci-dessous. Votre demande sera traitée sous 7 jours ouvrés.
+    </p>
 
-  <a href="mailto:loupiotte.creations@gmail.com?subject=Suppression%20du%20compte" class="cta">
-    Demander la suppression du compte
-  </a>
+    <form action="mailto:tonmail@domaine.com" method="post" enctype="text/plain">
+      <label>Email utilisé dans l'application :</label>
+      <input type="email" name="email" required />
 
-  <h2>Délais</h2>
-  <p>
-    Votre demande sera traitée dans un délai maximum de 30 jours.
-  </p>
+      <label>Message (optionnel) :</label>
+      <textarea name="message" rows="5"></textarea>
 
-  <footer>
-    © 2025 Octopus — Politique de confidentialité · Suppression des données
-  </footer>
+      <button type="submit">Envoyer la demande</button>
+    </form>
+
+    <div class="footer">
+      Ou contactez-nous directement :  
+      <br><strong>loupiotte.creations@gmail.com</strong>
+    </div>
+  </div>
+
 </body>
 </html>
